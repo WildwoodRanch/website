@@ -130,6 +130,18 @@ main h3{
     font-size: 40px;
 }
 
+main h4{
+    color : black;
+    font-family: 'ahoy_amigo_demoregular', 'Open Sans', sans-serif;
+    font-size: 30px;
+}
+
+main h4 .punctuation {
+    color : black;
+    font-size: 20px;
+    letter-spacing: -5px;
+}
+
 main h3 .punctuation {
     color : black;
     font-size: 30px;
