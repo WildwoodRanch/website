@@ -104,6 +104,11 @@ nav a, nav a:active {
     margin-right: 15px;
 }
 
+.smallText {
+    font-size: 14px;
+    line-height: 1.4em;
+}
+
 /* MAIN */
 main {
     text-align: center;
